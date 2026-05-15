@@ -1,0 +1,418 @@
+# Devinda Dasun - Portfolio Website
+
+A modern, animated portfolio website built with HTML, CSS, and JavaScript. Features particle background animations, smooth scrolling, scroll-triggered reveals, and a functional contact form.
+
+## 📋 Table of Contents
+
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [File Structure](#file-structure)
+- [Installation](#installation)
+- [Customization](#customization)
+- [Email Integration](#email-integration)
+- [Deployment](#deployment)
+- [Browser Support](#browser-support)
+- [Performance](#performance)
+- [License](#license)
+
+## ✨ Features
+
+### Visual Effects
+- **Particle Background**: Animated canvas with floating particles and connecting lines
+- **Scroll Reveal Animations**: Elements fade and slide into view on scroll
+- **Smooth Scrolling**: Seamless navigation between sections
+- **Active Navigation**: Highlights current section in navbar
+- **Hover Effects**: Interactive cards and buttons with transitions
+- **Glowing Accents**: Animated text glow on hero name
+
+### Sections
+1. **Hero**: Eye-catching landing with call-to-action buttons
+2. **About**: Personal introduction with animated visual element and skill tags
+3. **Services**: Grid of service offerings with hover effects
+4. **Projects**: Showcase of work with project cards
+5. **Contact**: Full contact form with validation and success notification
+
+### Interactive Elements
+- Fixed navigation bar with shadow on scroll
+- "Hire Me" button for quick contact
+- Form validation with error states
+- Success toast notification
+- Responsive design for all devices
+
+## 🛠 Tech Stack
+
+- **HTML5**: Semantic markup
+- **CSS3**: Modern styling with CSS Grid, Flexbox, custom properties
+- **Vanilla JavaScript**: No frameworks, pure ES6+
+- **Google Fonts**: Bebas Neue & Outfit font families
+- **Canvas API**: Particle animation background
+
+## 📁 File Structure
+
+```
+portfolio/
+│
+├── index.html              # Main HTML file
+├── style.css               # Complete stylesheet
+├── script.js               # All JavaScript functionality
+├── README.md               # This file
+│
+└── 38d198a7-9479-449d-8d18-fefcb04c17a3-removebg-preview.png
+    # Logo image (replace with your own)
+```
+
+## 🚀 Installation
+
+### 1. Download Files
+
+Download all files and place them in the same directory:
+- `index.html`
+- `style.css`
+- `script.js`
+- Your logo image
+
+### 2. Replace Logo
+
+Replace the logo image filename in `index.html` (line 33):
+
+```html
+<img src="YOUR-LOGO.png" alt="Your Name Logo">
+```
+
+### 3. Open in Browser
+
+Simply open `index.html` in any modern web browser. No build process required!
+
+### 4. (Optional) Use Local Server
+
+For best results, serve via local server:
+
+```bash
+# Using Python 3
+python -m http.server 8000
+
+# Using Node.js http-server
+npx http-server
+
+# Using PHP
+php -S localhost:8000
+```
+
+Then visit `http://localhost:8000`
+
+## 🎨 Customization
+
+### Colors
+
+Edit CSS variables in `style.css` (lines 28-35):
+
+```css
+:root {
+  --cyan: #00ffd5;        /* Primary accent color */
+  --pink: #ff4d6d;        /* Secondary accent */
+  --bg: #060912;          /* Background color */
+  --bg2: #0b1020;         /* Secondary background */
+  --card: #101828;        /* Card background */
+  --text: #eef2ff;        /* Main text color */
+  --muted: #7a90b8;       /* Muted text */
+}
+```
+
+### Content
+
+#### Personal Information
+Update these in `index.html`:
+- Name (line 51-53)
+- Tagline (line 48)
+- About section (lines 65-85)
+- Skills (lines 87-95)
+- Email address (line 168)
+- Location (line 172)
+
+#### Projects
+Add or modify projects (lines 119-163):
+
+```html
+<div class="project-card reveal">
+  <div class="project-thumb t1">🌐</div>
+  <div class="project-info">
+    <h3>Your Project Name</h3>
+    <p>Project description...</p>
+    <div class="project-tags">
+      <span class="ptag">Tech1</span>
+      <span class="ptag">Tech2</span>
+    </div>
+  </div>
+</div>
+```
+
+#### Services
+Edit service cards (lines 103-117):
+
+```html
+<div class="service-card reveal">
+  <div class="service-icon">🎯</div>
+  <h3>Your Service</h3>
+  <p>Service description...</p>
+</div>
+```
+
+### Particle Settings
+
+Modify particle behavior in `script.js` (lines 15-60):
+
+```javascript
+// Number of particles (line 59)
+for (let i = 0; i < 120; i++) {
+
+// Particle size range (line 33)
+this.size = Math.random() * 1.5 + 0.3;
+
+// Connection distance (line 87)
+if (distance < 100) {
+```
+
+## 📧 Email Integration
+
+The form currently simulates sending. Integrate with a real service:
+
+### Option 1: EmailJS (Recommended)
+
+1. Sign up at [EmailJS](https://www.emailjs.com/)
+2. Create email template
+3. Add EmailJS SDK before closing `</body>`:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+```
+
+4. Replace `sendMessage()` function in `script.js`:
+
+```javascript
+function sendMessage() {
+  // ... validation code ...
+  
+  emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', {
+    from_name: nameInput.value,
+    from_email: emailInput.value,
+    subject: subjectInput.value,
+    message: messageInput.value
+  }).then(() => {
+    // Success handling
+    toast.classList.add('show');
+    // Clear form
+  }).catch((error) => {
+    console.error('Error:', error);
+    alert('Failed to send message. Please try again.');
+  });
+}
+```
+
+### Option 2: FormSpree
+
+1. Sign up at [FormSpree](https://formspree.io/)
+2. Replace form with:
+
+```html
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <!-- Keep existing inputs, add name attributes -->
+  <input type="text" name="name" id="cf-name" ...>
+  <input type="email" name="email" id="cf-email" ...>
+  <textarea name="message" id="cf-message" ...></textarea>
+  <button type="submit">Send Message</button>
+</form>
+```
+
+### Option 3: Custom Backend
+
+Create your own API endpoint and fetch:
+
+```javascript
+fetch('https://yourapi.com/contact', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    name: nameInput.value,
+    email: emailInput.value,
+    subject: subjectInput.value,
+    message: messageInput.value
+  })
+})
+.then(response => response.json())
+.then(data => {
+  // Handle success
+})
+.catch(error => {
+  // Handle error
+});
+```
+
+## 🌐 Deployment
+
+### GitHub Pages
+
+1. Create repository
+2. Push files
+3. Go to Settings → Pages
+4. Select branch and folder
+5. Save
+
+Your site will be at: `https://username.github.io/repository-name/`
+
+### Netlify
+
+1. Drag and drop folder to [Netlify Drop](https://app.netlify.com/drop)
+2. Or connect GitHub repository
+3. Auto-deploys on push
+
+### Vercel
+
+```bash
+npm i -g vercel
+vercel
+```
+
+### Traditional Hosting
+
+Upload all files via FTP to your web host's public directory.
+
+## 🌍 Browser Support
+
+- ✅ Chrome 90+
+- ✅ Firefox 88+
+- ✅ Safari 14+
+- ✅ Edge 90+
+- ✅ Opera 76+
+
+### Required Features
+- CSS Grid & Flexbox
+- CSS Custom Properties
+- Intersection Observer API
+- Canvas API
+- ES6+ JavaScript
+
+## ⚡ Performance
+
+### Current Optimizations
+
+- Debounced scroll events
+- Intersection Observer for reveals
+- CSS transforms for animations (GPU accelerated)
+- Minimal DOM queries
+- RequestAnimationFrame for canvas
+
+### Recommended Improvements
+
+1. **Lazy Loading**: Add for images
+   ```html
+   <img loading="lazy" src="image.jpg" alt="...">
+   ```
+
+2. **Preload Critical Resources**:
+   ```html
+   <link rel="preload" as="font" href="font.woff2">
+   ```
+
+3. **Minify for Production**:
+   ```bash
+   # CSS
+   npx cleancss -o style.min.css style.css
+   
+   # JS
+   npx terser script.js -o script.min.js
+   ```
+
+4. **Add Service Worker** for offline support
+
+5. **Use CDN** for static assets
+
+## 📊 Analytics (Optional)
+
+### Google Analytics
+
+Add before `</head>`:
+
+```html
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GA_MEASUREMENT_ID');
+</script>
+```
+
+### Plausible Analytics (Privacy-friendly)
+
+```html
+<script defer data-domain="yourdomain.com" src="https://plausible.io/js/script.js"></script>
+```
+
+## 🔧 Troubleshooting
+
+### Particles Not Showing
+- Check browser console for errors
+- Ensure `#bg-canvas` exists in HTML
+- Verify JavaScript is loaded
+
+### Form Not Submitting
+- Check email service integration
+- Verify all input IDs match JavaScript
+- Check browser console for errors
+
+### Animations Not Working
+- Check if Intersection Observer is supported
+- Ensure `.reveal` class is on elements
+- Verify CSS animations are enabled
+
+### Navbar Not Sticky
+- Ensure `position: fixed` in CSS
+- Check z-index values
+- Verify no parent has `transform` property
+
+## 🎯 SEO Optimization
+
+Add to `<head>`:
+
+```html
+<!-- Primary Meta Tags -->
+<meta name="title" content="Devinda Dasun - Web Developer & AI Enthusiast">
+<meta name="description" content="Portfolio of Devinda Dasun - Full-stack web developer specializing in modern web applications and AI solutions.">
+<meta name="keywords" content="web developer, AI, portfolio, full-stack">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourwebsite.com/">
+<meta property="og:title" content="Devinda Dasun - Portfolio">
+<meta property="og:description" content="Web Developer & AI Enthusiast">
+<meta property="og:image" content="https://yourwebsite.com/preview.jpg">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://yourwebsite.com/">
+<meta property="twitter:title" content="Devinda Dasun - Portfolio">
+<meta property="twitter:description" content="Web Developer & AI Enthusiast">
+<meta property="twitter:image" content="https://yourwebsite.com/preview.jpg">
+```
+
+## 📝 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🤝 Contributing
+
+Feel free to fork, modify, and use this template for your own portfolio!
+
+## 📞 Support
+
+For questions or issues:
+- Email: devinda@example.com
+- Create an issue on GitHub
+- Check documentation comments in code
+
+---
+
+**Built with ❤️ by Devinda Dasun**
+
+Last Updated: 2026

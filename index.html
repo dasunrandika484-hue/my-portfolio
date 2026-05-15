@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Devinda Dasun - Web Developer & AI Enthusiast Portfolio">
+  <title>Devinda Dasun | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <nav id="navbar">
+    <div class="logo">
+      <img src="38d198a7-9479-449d-8d18-fefcb04c17a3-removebg-preview.png" alt="Devinda Dasun Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#tech-stack">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-hire">Hire Me</div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Web Developer &amp; AI Enthusiast</div>
+        <h1 class="hero-name">Devinda<br><span class="accent">Dasun.</span></h1>
+        <p class="hero-sub">I build modern, responsive, and high-performing websites and digital solutions that help individuals and businesses grow their online presence. As the founder of SilentX Digital Solutions, I transform ideas into professional, user-friendly, and scalable products that deliver real results.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-primary">View My Work</a>
+          <button type="button" class="btn-outline cv-trigger-btn" id="show-cv-btn">Download CV</button>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://facebook.com/YOUR_USERNAME" class="hero-social-link" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/YOUR_USERNAME" class="hero-social-link" target="_blank" rel="noopener" aria-label="Twitter / X">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="20" height="20"><path d="M4 4l16 16M20 4 4 20"/></svg>
+          </a>
+          <a href="https://youtube.com/@YOUR_CHANNEL" class="hero-social-link" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#080b12"/></svg>
+          </a>
+          <a href="https://instagram.com/YOUR_USERNAME" class="hero-social-link" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://github.com/dasunrandika484-hue" class="hero-social-link" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/dasun-randika-b75870392/" class="hero-social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+
+      </div>
+      <div class="hero-visual reveal">
+        <img src="ChatGPT Image May 6, 2026, 01_52_45 PM.png" alt="Devinda Dasun" class="hero-image" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT (Education embedded inside) -->
+  <section id="about">
+    <div class="section-inner">
+
+      <!-- About grid: text + photo -->
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <div class="section-label">About Me</div>
+          <h2 class="section-heading">Developer.<br>Creator.<br>Thinker.</h2>
+          <p>I'm a <strong>passionate web developer</strong> and BSc (Hons) Computing student with a strong interest in building modern, user-friendly, and scalable digital solutions. As the founder of SilentX Digital Solutions, I specialize in web development, UI/UX design, and innovative technologies that help individuals and businesses establish a powerful online presence. My goal is to transform ideas into high-quality digital products that deliver real value and long-term success.</p>
+          <div class="skills-list">
+            <span class="skill-tag">HTML / CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">AI / ML</span>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="dd-ring2"></div>
+          <div class="dd-ring"></div>
+          <div class="about-photo-wrap">
+            <img src="Gemini_Generated_Image_mukla2mukla2mukl.png" alt="Devinda Dasun" class="about-photo" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Education sub-block (no navbar link, lives inside About) -->
+      <div class="edu-block">
+        <div class="edu-block-header reveal">
+          <div class="section-label">Academic Background</div>
+          <h3 class="edu-block-title">Education</h3>
+        </div>
+
+        <div class="edu-timeline">
+
+          <div class="edu-item reveal">
+            <div class="edu-meta">
+              <span class="edu-degree">BSc (Hons) Computing</span>
+              <span class="edu-badge ongoing">Ongoing</span>
+            </div>
+            <div class="edu-institution">IDMN Campus &nbsp;&middot;&nbsp; Gampaha</div>
+            <hr class="edu-divider">
+            <p class="edu-desc">A comprehensive undergraduate degree covering software engineering, web technologies, artificial intelligence, databases, and systems design. Actively working on real-world projects that bridge academic theory with practical development — building strong foundations in problem-solving, programming, and modern digital systems.</p>
+            <div class="edu-tags">
+              <span class="edu-tag">Software Engineering</span>
+              <span class="edu-tag">Web Technologies</span>
+              <span class="edu-tag">AI &amp; ML</span>
+              <span class="edu-tag">Databases</span>
+              <span class="edu-tag">Systems Design</span>
+            </div>
+          </div>
+
+          <div class="edu-item reveal">
+            <div class="edu-meta">
+              <span class="edu-degree">Diploma in ICT &amp; Diploma in English</span>
+              <span class="edu-badge">Completed</span>
+            </div>
+            <div class="edu-institution">IMBS Green Campus &nbsp;&middot;&nbsp; Gampaha</div>
+            <hr class="edu-divider">
+            <p class="edu-desc">Dual diploma program covering core ICT fundamentals including computer hardware, networking, software applications, and digital literacy — paired with a structured English language diploma that strengthened professional communication skills for the tech industry. This combination built a solid platform for further computing studies and client-facing work.</p>
+            <div class="edu-tags">
+              <span class="edu-tag">ICT Fundamentals</span>
+              <span class="edu-tag">Networking</span>
+              <span class="edu-tag">Digital Literacy</span>
+              <span class="edu-tag">Professional English</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-inner">
+      <div class="section-label reveal">What I Do</div>
+      <h2 class="section-heading reveal">Services</h2>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">💻</div>
+          <h3>Web Development</h3>
+          <p>Fast, modern, and SEO-friendly websites built with clean code and smooth user experience.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">🤖</div>
+          <h3>AI Solutions</h3>
+          <p>Smart AI-powered features and automation ideas to improve workflow and productivity.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">✍️</div>
+          <h3>Content Creation</h3>
+          <p>Creative digital content for websites and social platforms that matches your brand voice.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Mobile-first layouts that look perfect on phones, tablets, laptops, and large screens.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Clean and user-focused interface designs that improve engagement and overall usability.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section id="tech-stack">
+    <div class="section-inner">
+      <div class="tech-stack-head reveal">
+        <div class="tech-head-frame">
+          <div class="tech-head-accent" aria-hidden="true"></div>
+          <div class="tech-head-copy">
+            <p class="tech-eyebrow">My toolkit</p>
+            <h2 class="tech-headline">Interfaces, systems &amp; <span class="tech-gradient-text">creative tools</span></h2>
+            <p class="tech-deck">What I reach for when shipping real work—frontend and backend, AI workflows, and content-side tooling.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tech-skills-bento">
+        <article class="tech-card tech-card--fe reveal">
+          <h3 class="tech-card-title">💻 Frontend Development</h3>
+          <div class="tech-tags">
+            <span class="tech-pill">HTML</span>
+            <span class="tech-pill">CSS3</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">Next.js</span>
+          </div>
+        </article>
+        <article class="tech-card tech-card--be reveal">
+          <h3 class="tech-card-title">⚙️ Backend Development</h3>
+          <div class="tech-tags">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">Express.js</span>
+            <span class="tech-pill">Flask</span>
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">MongoDB</span>
+          </div>
+        </article>
+        <article class="tech-card tech-card--ai reveal">
+          <h3 class="tech-card-title tech-card-title--long">🤖 Artificial Intelligence &amp; Machine Learning</h3>
+          <div class="tech-tags">
+            <span class="tech-pill">Claude AI</span>
+            <span class="tech-pill">Gemini</span>
+            <span class="tech-pill">VS Code</span>
+            <span class="tech-pill">Cursor</span>
+            <span class="tech-pill">GitHub</span>
+            <span class="tech-pill">Vercel</span>
+          </div>
+        </article>
+        <article class="tech-card tech-card--cc reveal">
+          <h3 class="tech-card-title">📝 Content Creation</h3>
+          <div class="tech-tags">
+            <span class="tech-pill">Suno</span>
+            <span class="tech-pill">Grok</span>
+            <span class="tech-pill">Veo 3</span>
+            <span class="tech-pill">Nano Banana</span>
+            <span class="tech-pill">Leonardo</span>
+          </div>
+        </article>
+        <article class="tech-card tech-card--ux reveal">
+          <h3 class="tech-card-title">🎨 UI/UX Design</h3>
+          <div class="tech-tags">
+            <span class="tech-pill">Figma</span>
+            <span class="tech-pill">Framer</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-label reveal">My Work</div>
+      <h2 class="section-heading reveal">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal highlight-card"
+          data-title="Silent X Academy LMS"
+          data-emoji="🎓"
+          data-thumb="t-lms"
+          data-desc="Grades 6-11 සිසුන් සඳහාම වෙන් වූ, සියලුම අධ්‍යාපනික සම්පත් එකම තැනකින් ලබාගත හැකි නවීන LMS පද්ධතියකි. මෙය Vercel හරහා host කර ඇති අතර ඉතා වේගවත් අත්දැකීමක් ලබා දෙයි."
+          data-tags="HTML, CSS, JavaScript, Vercel"
+          data-live="https://silent-x-academy-lms.vercel.app"
+          data-github="#">
+          <div class="project-thumb t-lms">🎓</div>
+          <div class="project-info">
+            <div class="card-badge">Featured</div>
+            <h3>Silent X Academy</h3>
+            <p>A professional LMS platform built for grades 6-11.</p>
+            <div class="project-tags">
+              <span class="ptag">HTML</span>
+              <span class="ptag">CSS</span>
+              <span class="ptag">Vercel</span>
+            </div>
+            <div class="project-view-hint">Click to view details →</div>
+          </div>
+        </div>
+
+        <div class="project-card reveal"
+          data-title="Portfolio Website"
+          data-emoji="🌐"
+          data-thumb="t1"
+          data-desc="A sleek personal portfolio built from scratch with pure HTML, CSS, and JavaScript."
+          data-tags="HTML, CSS, JavaScript"
+          data-live="#"
+          data-github="#">
+          <div class="project-thumb t1">🌐</div>
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>A sleek personal portfolio showcasing my skills and personality.</p>
+            <div class="project-tags">
+              <span class="ptag">HTML</span>
+              <span class="ptag">CSS</span>
+              <span class="ptag">JS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal"
+          data-title="AI Resume Tool"
+          data-emoji="📄"
+          data-thumb="t2"
+          data-desc="An AI-powered tool that generates and optimizes resumes using NLP."
+          data-tags="Python, AI, React"
+          data-live="#"
+          data-github="#">
+          <div class="project-thumb t2">📄</div>
+          <div class="project-info">
+            <h3>AI Resume Tool</h3>
+            <p>An AI tool that optimizes resumes based on job descriptions.</p>
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">React</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <div class="modal-thumb" id="modal-thumb">
+        <span class="modal-emoji" id="modal-emoji">🌐</span>
+      </div>
+      <div class="modal-content">
+        <h2 class="modal-title" id="modal-title">Project Title</h2>
+        <p class="modal-desc" id="modal-desc">Description</p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <div class="modal-actions">
+          <a href="#" class="modal-btn modal-btn-primary" id="modal-live" target="_blank"><span>🚀</span> Live Demo</a>
+          <a href="#" class="modal-btn modal-btn-outline" id="modal-github" target="_blank"><span>💻</span> View Code</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+
+      <div class="footer-center-block">
+        <div class="footer-logo-text">Devinda<span class="footer-accent">.</span></div>
+        <p class="footer-tagline">Web Developer &amp; AI Enthusiast.<br>Building the future, one line at a time.</p>
+
+        <div class="footer-icon-row">
+          <a href="https://facebook.com/YOUR_USERNAME" class="footer-icon-btn" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/YOUR_USERNAME" class="footer-icon-btn" target="_blank" rel="noopener" aria-label="Twitter / X">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://youtube.com/@YOUR_CHANNEL" class="footer-icon-btn" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#080b12"/></svg>
+          </a>
+          <a href="https://instagram.com/YOUR_USERNAME" class="footer-icon-btn" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://github.com/dasunrandika484-hue" class="footer-icon-btn" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/dasun-randika-b75870392/" class="footer-icon-btn" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+
+        <nav class="footer-nav-row" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#tech-stack">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-glow-line"></div>
+        <p class="footer-copy">&copy; <span id="footer-year"></span> Devinda Dasun &nbsp;&middot;&nbsp; Designed &amp; Built with <span class="footer-heart">&#10084;</span> by Devinda Dasun</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
