@@ -262,34 +262,43 @@
    
    
    /* ──────────────────────────────────────────
-      5.  CV / Download Button Modal
+      5.  CV / Download Button
       ────────────────────────────────────────── */
    (function initCVTrigger() {
      const triggerBtn = document.getElementById('show-cv-btn');
      if (!triggerBtn) return;
-   
-     // Create CV modal dynamically
-     const cvOverlay = document.createElement('div');
-     cvOverlay.className = 'cv-modal-overlay';
-     cvOverlay.innerHTML = `
-       <div class="cv-modal-box">
-         <h3>Download CV</h3>
-         <p>Get a copy of my latest resume to learn more about my experience and skills.</p>
-         <div class="cv-modal-actions">
-           <a href="cv.pdf" download class="btn-primary" id="cv-download-link">⬇ Download PDF</a>
-           <button class="btn-outline" id="cv-cancel-btn">Cancel</button>
-         </div>
-       </div>
-     `;
-     document.body.appendChild(cvOverlay);
-   
-     function openCV()  { cvOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
-     function closeCV() { cvOverlay.classList.remove('open'); document.body.style.overflow = ''; }
-   
-     triggerBtn.addEventListener('click', openCV);
-     document.getElementById('cv-cancel-btn')?.addEventListener('click', closeCV);
-     cvOverlay.addEventListener('click', e => { if (e.target === cvOverlay) closeCV(); });
-     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCV(); });
+
+     const CV_PATH      = 'assets/files/Devinda_Dasun_CV_Final (2).pdf';
+     const CV_FILENAME  = 'Devinda_Dasun_CV_Final (2).pdf';
+
+     triggerBtn.addEventListener('click', function () {
+       triggerBtn.textContent = 'Downloading…';
+       triggerBtn.disabled = true;
+
+       fetch(CV_PATH)
+         .then(res => {
+           if (!res.ok) throw new Error('File not found');
+           return res.blob();
+         })
+         .then(blob => {
+           const blobUrl = URL.createObjectURL(blob);
+           const link    = document.createElement('a');
+           link.href     = blobUrl;
+           link.download = CV_FILENAME;
+           document.body.appendChild(link);
+           link.click();
+           document.body.removeChild(link);
+           setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+         })
+         .catch(() => {
+           // Fallback: open in new tab if fetch fails
+           window.open(CV_PATH, '_blank');
+         })
+         .finally(() => {
+           triggerBtn.textContent = 'Download CV';
+           triggerBtn.disabled = false;
+         });
+     });
    })();
    
    
@@ -494,7 +503,3 @@
    
      setTimeout(tick, 1200);
    })();
-   
-   document.getElementById('show-cv-btn').addEventListener('click', () => {
-     window.open('assets/files/Devinda_Dasun_CV_Final (2).pdf', '_blank');
-   });
